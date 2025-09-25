@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "MdPlace",
+    "title": "Address",
+    "details": "Kathmandu, Nepal"
+  },
+  {
+    "icon": "IoCallSharp",
+    "title": "Phone",
+    "details": "+977 9800000000"
+  },
+  {
+    "icon": "TbMailPlus",
+    "title": "Email",
+    "details": "example@mail.com"
+  }
+]
